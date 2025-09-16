@@ -1,0 +1,6 @@
+train: C:/Users/HP PRO/PycharmProjects/test/yolo/fruit_vegtable/train/images
+val: C:/Users/HP PRO/PycharmProjects/test/yolo/fruit_vegtable/valid/images
+test: C:/Users/HP PRO/PycharmProjects/test/yolo/fruit_vegtable/test/images
+
+nc: 25
+names: ['apple', 'banana', 'beans', 'beetroot', 'cabbage', 'capsicum', 'carrot', 'cauliflower', 'corn', 'cucumber', 'eggplant', 'garlic', 'ginger', 'grape', 'jalapeno', 'kiwi', 'lemon', 'lettuce', 'onion', 'pear', 'pineapple', 'potato', 'spinach', 'tomato', 'turnip']

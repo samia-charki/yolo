@@ -1,0 +1,18 @@
+# تجاهل مجلد المشروع القديم أو الغير مستخدم
+fruit_disease_web/
+debut/
+fruit_disease_detector/
+dataset/
+google colab/
+photos/
+wheights/
+*.pt
+fruit_vegtable/
+# تجاهل الملفات المؤقتة
+*.tmp
+*.log
+_pycache_/
+
+# تجاهل أي ملفات أخرى كبيرة أو غير ضرورية
+*.zip
+*.rar
